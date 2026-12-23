@@ -40,9 +40,6 @@ public class Game {
         display.drawBoard(board);
         gameOver = false;
         turn = 0;
-        p1 = new Player(false, "White");
-        p2 = new Player(true, "Black");
-        currentPlayer = p1;
     }
 
     public static void main(String[] args) {
